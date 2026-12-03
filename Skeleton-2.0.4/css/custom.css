@@ -133,9 +133,9 @@ input[type="button"].button-primary {
 /* sections */
 
 .hero {
-  background: url(/images/team-bg.png);
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url(/images/team-group.jpg); /* dark overlay keeps the white logo and text legible */
   background-size: cover; /* Adjust as needed */
-  background-position: center center;
+  background-position: center 40%;
   color: #fff;
   text-align: center;
   height: 600px;
